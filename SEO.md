@@ -145,3 +145,19 @@ Emin olunmayan / sahibinin kontrol etmesi gerekenler:
 - Kural: `dateModified`, görünür "Son güncelleme", `article:modified_time` ve sitemap `lastmod` yalnız o sayfanın metin/veri içeriği gerçekten değiştiğinde güncellenir; footer/menü bağlantısı, "İlgili rehberler" listesi, CSS sürüm numarası ve JSON-LD katalog eklemesi tarih güncellemesi sayılmaz. `datePublished` değişmez.
 - Düzeltilen: iki eski rehberin tarihi yalnız tarih alanı değiştirilerek 8 Kasım'a çekilmişti; geri alındı (doğum odası seçim rehberi 12 Ekim, bakım rehberi 1 Kasım: lambader cümlesi). Sitemap: doğum odası 20 Ekim, nişan ve organizasyon 12 Ekim, vitrin ve lambader 1 Kasım, sosyal medya 30 Ekim (Instagram verisi), ana sayfa ve rehber dizini ile dört yeni sayfa 8 Kasım.
 - Kumaş/kağıt ve kiralama/satın alma rehberlerine karşılaştırma tablosu eklendi (içerik aynı, biçim tablo).
+
+## 12. Kanca turu (26 Kasım 2026)
+
+Search Console (90 gün, 26 Kas): 515 gösterim, 34 tık, ort. 7,3. Sayfa: doğum odası 13 tık/186 gösterim (6,4), ana sayfa 9/71 (8,8), organizasyon 7/106 (6,8), nişan 4/77 (6,9), vitrin 0/42 (8,3), dev kağıt çiçek nedir 0/18 (13,2), bakım 0/12 (5,0). Sorgu: "vitrin süsleme" 24, "çiçekçi vitrin dekorasyonu" 9,3, "dev çiçek organizasyon" 4,9, "çiçekli arka fon nişan" 9, "kağıt çiçeği bakımı" 1,0.
+
+Rakip SERP gözlemi: bu sorgularda ilk sayfa çoğunlukla ürün listeleri (Çiçeksepeti, Koçtaş, Trendyol), Armut ilanları ve şablon siteleri; "çiçekli arka fon nişan" tarafında 100x70 cm baskı branda fonlar. Bilgi veren, gerçek iş görselli hizmet sayfası az. Boşluk buna göre dolduruldu.
+
+İlke: her niyet kümesi tek sayfada (yeni URL açılmadı, reklam açılış URL'leri aynı). Başlık, açıklama, H1 ve ilk iki cümle okuyanın derdini tanır, sonra çözüm ve net bilgi gelir. Kanca başlıklarında marka eki 60 karakteri aşıyorsa kaldırıldı (Google site adını ayrıca gösterir).
+
+- `/vitrin-tasarimi/` (vitrin süsleme, vitrin dekorasyonu, çiçekçi vitrin dekorasyonu): yeni "Vitrininiz neden fark edilmiyor olabilir?" bölümü, sezona göre vitrin fikirleri (yılbaşı, Sevgililer Günü, bahar, Anneler Günü, yaz, açılış) ve önerilen sipariş zamanı tablosu (2–3 hafta önerisi + 1–3 hafta üretim + 3–4 gün kargodan hesaplandı), çiçekçi vitrini bölümü, çalışılan mağazalar listesi (isler sayfasında zaten yayımlı adlar), galeriye isler'deki 6 gerçek vitrin görseli, 4 yeni SSS.
+- `/nisan-susleme/` (çiçekli arka fon nişan): baskı (branda) fon ile dev çiçek fon karşılaştırma tablosu, renk seçimi bölümü, 3 yeni SSS.
+- `/organizasyon/` (dev çiçek organizasyon): "Dev çiçek organizasyonda nerelerde kullanılır?" bölümü (yalnız yapılmış işlerden), 1 yeni SSS; açıklama 180 → 155 karakter.
+- Ana sayfa, lambader, doğum odası (yalnız giriş), işlerimiz (başlık 66 → 65), atölye, rehber dizini ve üç rehber: kanca girişleri ve açıklamalar. Bakım rehberinin başlığı (1. sırada) korunmuştur.
+- İç bağlantı metinleri "vitrin süsleme", "çiçekli arka fon", "dev çiçek organizasyon" yönünde güncellendi. Sitemap lastmod yalnız içeriği değişen sayfalarda 26 Kasım; rehberlerde dateModified ve görünür tarih aynı.
+
+2–4 hafta sonra bakılacaklar: "vitrin süsleme" sırası (hedef ilk 10, sonra ilk 5), vitrin sayfasının gösterimi; "çiçekli arka fon nişan" ve "dev kağıt çiçek" sırası; organizasyon ve ana sayfada TO (yeni açıklamalar); bakım rehberi 1. sırada kalıyor mu.
