@@ -161,3 +161,12 @@ Rakip SERP gözlemi: bu sorgularda ilk sayfa çoğunlukla ürün listeleri (Çi�
 - İç bağlantı metinleri "vitrin süsleme", "çiçekli arka fon", "dev çiçek organizasyon" yönünde güncellendi. Sitemap lastmod yalnız içeriği değişen sayfalarda 26 Kasım; rehberlerde dateModified ve görünür tarih aynı.
 
 2–4 hafta sonra bakılacaklar: "vitrin süsleme" sırası (hedef ilk 10, sonra ilk 5), vitrin sayfasının gösterimi; "çiçekli arka fon nişan" ve "dev kağıt çiçek" sırası; organizasyon ve ana sayfada TO (yeni açıklamalar); bakım rehberi 1. sırada kalıyor mu.
+
+## 9. `/izmir/` sayfası (29 Kasım 2026)
+
+- Neden: Google'da "izmir dev krapon çiçek" aramasında İzmir'e ayrılmış sayfamız yoktu; sonuçları başlığında/açıklamasında "İzmir" geçen atölye Instagram gönderileri ve İşletme Profili olan yerel işletmeler (yerel paket) dolduruyordu. Site genelinde "İzmir" kurulum/kiralama cümlelerinde geçiyor ama hiçbir title/H1'de yoktu.
+- Title: "İzmir Dev Çiçek ve Doğum Odası Süsü | Eden Floral Art" (53 kr); description 147 kr; H1 "İzmir'de dev çiçek, krapon, tül ve organzeden."
+- İçerik yalnız sitede zaten onaylı bilgilerle: İzmir'de kiralama ve yerinde kurulum ("genellikle"), süreler, malzemeler. Uydurma İzmir işi, semt, hastane adı yok. Bölümler: doğum odası, nişan/kına, vitrin, organizasyon, krapon vs tül/organze, kiralama vs satın alma, sipariş adımları, 8 SSS (görünür SSS ile FAQPage birebir).
+- JSON-LD: Florist + WebSite + WebPage + ImageObject + BreadcrumbList + Service (`areaServed` İzmir) + FAQPage.
+- İç link: tüm sayfaların footer'ına "İzmir"; ana sayfadaki "İstanbul, İzmir ve Türkiye geneli" paragrafından link. Sitemap ve llms.txt'ye eklendi.
+- Sonraki: Search Console'da `/izmir/` için "Dizine eklenmesini iste"; İşletme Profili (bölüm 5) yerel paket için şart; İzmir işleri olunca sayfaya gerçek İzmir örnekleri eklenmeli.
