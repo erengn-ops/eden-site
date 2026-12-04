@@ -1,7 +1,11 @@
 name: Shopier senkronu
 
-# Shopier, GitHub sunucularından gelen istekleri 403 ile reddediyor (12 Eki 2026).
-# Bu yüzden zamanlama kapalı; senkron yerel makinede çalışıyor. Elle tetikleme açık.
+# Shopier, GitHub sunucularından gelen istekleri 403 ile reddediyor (12 Eki 2026'da iki koşu da
+# HTTP 403 ile düştü). Bu yüzden zamanlama kapalı ve bu iş akışı GitHub'da ÇALIŞMAZ.
+# Senkron yalnız yerel makineden elle yapılır (otomatik yerel zamanlayıcı YOK):
+#   python3 -m venv .venv && .venv/bin/pip install pillow
+#   .venv/bin/python scripts/shopier_sync.py && python3 scripts/llms_full.py
+# Sonra data/shopier.json, images/shop, magaza/index.html, index.html, llms-full.txt commit + push.
 on:
   workflow_dispatch:
 

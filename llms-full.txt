@@ -41,6 +41,10 @@ Satışta
 ## Hemen alabileceğiniz modeller
 Hazır modeller: sepete ekleyin, ödemeyi Shopier üzerinden güvenle yapın.
 Sepete ekle
+### İkili dandelion
+7.000 TL
+Dev çiçek
+Sepete ekle
 ### İkili lilyum
 16.000 TL
 Dev çiçek
@@ -60,10 +64,6 @@ Sepete ekle
 ### Polin İkili Lambader
 12.000 TL
 Lambader
-Sepete ekle
-### Aurea
-4.000 TL
-Masa lambası
 Tüm ürünler ve fiyatlar
 Atölyeden
 Her sene bir kaç çiçek ekleye ekleye geldiğimiz sonuç.
@@ -892,6 +892,10 @@ Mağaza · El yapımı
 # Hazır modeller
 Lambader, masa lambası ve dev çiçekler; her biri siparişe göre atölyemizde hazırlanır. Ödeme güvenle Shopier'de yapılır. Dev çiçek lambader hakkında
 Sepete ekle
+### İkili dandelion
+7.000 TL
+Dev çiçek
+Sepete ekle
 ### İkili lilyum
 16.000 TL
 Dev çiçek
@@ -945,7 +949,7 @@ Sepete ekle
 Dev çiçek
 Sepete ekle
 ### 3’lü Gül
-13.000 TL
+11.000 TL
 Dev çiçek
 Sepete ekle
 ### Sun
@@ -1432,7 +1436,7 @@ Model | Ne içeriyor | Fiyat
 Masa lambaları (Aurea, Lunaria, Nara, Cynara, Nenu, Hydra, Pema) | EVA köpükten çiçek masa lambası | 4.000 TL
 Tek gövdeli lambader (Polin, Freya, Sun) | Toplam boy 1,60–1,70 m, çiçek çapı 55 cm; esnek gövde ve demir ayaklık | 7.000 TL
 Lilyum | EVA, 80 cm çap; fiyat yalnız çiçek başı içindir | 7.000 TL
-İkili dandelion | İki karahindiba çiçeği | 7.000 TL
+İkili dandelion | Biri büyük, biri küçük iki beyaz karahindiba | 7.000 TL
 3'lü gül | Krapon kağıttan gül demeti | 11.000 TL
 Polin ikili lambader | İki çiçekli lambader | 12.000 TL
 İkili Freya | Organze ve krapon; boylar 170 ve 160 cm | 14.000 TL

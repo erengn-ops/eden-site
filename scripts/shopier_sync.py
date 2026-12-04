@@ -1,7 +1,8 @@
 """Shopier mağazasındaki ürünleri siteye yazar.
 
-GitHub Actions'ta çalışır (.github/workflows/shopier.yml). Shopier'in herkese
-açık mağaza sayfasını okur; API anahtarı gerekmez.
+Shopier GitHub sunucularına 403 verdiği için YEREL makinede elle çalıştırılır
+(bkz. .github/workflows/shopier.yml başındaki not). Shopier'in herkese açık
+mağaza sayfasını okur; API anahtarı gerekmez.
 
 Çıktılar:
   data/shopier.json        -> ürün listesi (ad, fiyat, stok, görsel, bağlantı)
@@ -112,7 +113,7 @@ CAT_LABELS = {"lambader": "Lambader", "masa": "Masa lambası", "cicek": "Dev çi
 def category(p):
     """Shopier kart verisinde kategori yok; ad ve fiyattan çıkarılır."""
     n = p["name"].upper()
-    if any(k in n for k in ("LİLYUM", "LILYUM", "GÜL", "BABY")):
+    if any(k in n for k in ("LİLYUM", "LILYUM", "GÜL", "BABY", "DANDELION", "KARAHİNDİBA", "KARAHINDIBA")):
         return "cicek"
     if p["price"] and p["price"] <= 5000:
         return "masa"
