@@ -1,0 +1,4 @@
+# İç notlar ve betikler sitede yayınlanmaz (GitHub Pages / Jekyll).
+exclude:
+  - "*.md"
+  - scripts
