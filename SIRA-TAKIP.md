@@ -33,6 +33,12 @@ Search Console (16 ay, 4 Ara): toplam 46 tık / 732 gösterim / ort. 7,3. /dogum
 ama bu sayfanın sorguları gizli (az aranan uzun kuyruk), "doğum" ya da "hastane" içeren hiçbir sorgu tabloda yok.
 /izmir/ (29 Kas) henüz hiç gösterim almamış.
 
+GSC URL denetimi (4 Ara gece): **/izmir/ "URL Google tarafından bilinmiyor"** (29 Kas'tan beri hiç taranmamış;
+"dev çiçek izmir"de /izmir/ yerine /organizasyon/ çıkmasının nedeni bu). /izmir/hastane-odasi-susleme/ için
+"Dizine eklenmesini iste" gönderildi (öncelikli tarama sırasına alındı). /izmir/ için istek günlük kotaya takıldı:
+**5 Aralık'ta GSC'de /izmir/ için yeniden "Dizine eklenmesini iste".** Değişen adresler IndexNow'a gönderildi (200).
+GSC genel bakış: 12 sayfa dizinde, 4 sayfa dizinde değil; sitemap 24 adres.
+
 ## 18 Aralık kontrolünde bakılacak
 
 1. `site:edenfloralart.com/izmir/` iki sayfa dizinde mi? Değilse GSC URL denetimi → "Dizine eklenmesini iste".
