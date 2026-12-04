@@ -1,40 +1,88 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://edenfloralart.com/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-couture.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-ginza-karahindiba-lilyum.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/nisan-sari-beyaz-cicek-cit.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dugun-beyaz-dev-cicekler.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/organizasyon-renkli-dev-cicekler-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-spring-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/polin-lambader.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-isikli-cicek-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/nisan-sari-dev-cicekler-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/lilyum-dugun.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-tul-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dugun-beyaz-dev-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-isikli-cicek-mavi-elbise.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-lila-kumas-heykel.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dev-kelebekler-cimen.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/katli-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-couture-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-gelincik-seti.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-ranunculus-karahindiba.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/dogum-odasi-susu/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/katli-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi-kapi-susu-organze-krapon-set.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/organizasyon-renkli-dev-cicekler-1000.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/nisan-susleme/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/nisan-sari-dev-cicekler.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/lilyum-dugun.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dugun-beyaz-dev-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dugun-beyaz-dev-cicekler.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/nisan-sari-beyaz-cicek-cit.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/vitrin-tasarimi/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-couture.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-tul-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-led-ekran.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-spring-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-ginza-karahindiba-lilyum.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-isikli-cicek-mavi-elbise.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-lila-kumas-heykel.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/isler/DSpB_gUiBKu-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/isler/DMX2iDkoWK6-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/isler/DL6_B6hoz5w-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/isler/DUQd_wliHRp-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/isler/DYB3pZLiEj1-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/isler/DdBPzhRiEQ--9.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/lambader/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-organze-lambader.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/organizasyon/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/organizasyon-renkli-dev-cicekler.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dugun-beyaz-dev-cicekler.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-lila-kumas-heykel.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-lila-kumas-tavan.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/sosyal-medya/</loc>
@@ -53,12 +101,14 @@
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/rehber/dev-kagit-cicek-bakimi/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-beyaz-lilyum.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/magaza/</loc>
@@ -71,71 +121,116 @@
     <lastmod>2026-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/nisan-sari-dev-cicekler-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-ginza-karahindiba-lilyum.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/lilyum-dugun.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-tul-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/organizasyon-renkli-dev-cicekler-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dugun-beyaz-dev-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/polin-lambader.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-isikli-cicek-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-isikli-cicek-mavi-elbise.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-lila-kumas-heykel.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dev-kelebekler-cimen.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/katli-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-gelincik-seti.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-ranunculus-karahindiba.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-organze-lambader.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-yosunlu-kompozisyon.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-sakayik-kelebek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-sari-beyaz-altin-kaide.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-ranunculus-anemon.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/atolye/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-karisik-sakayik.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/rehber/dev-kagit-cicek-nedir/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-pembe-dahlia.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/rehber/kagit-cicek-mi-kumas-cicek-mi/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-spring-1000.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/rehber/dev-cicek-kiralama-mi-satin-alma-mi/</loc>
     <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/nisan-sari-dev-cicekler-1000.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/izmir/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/nisan-sari-dev-cicekler-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dugun-beyaz-dev-cicekler.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-spring-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/organizasyon-renkli-dev-cicekler-1000.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://edenfloralart.com/izmir/hastane-odasi-susleme/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi-kapi-susu-organze-krapon-set.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/katli-cicek.webp</image:loc></image:image>
+    <image:image><image:loc>https://edenfloralart.com/images/organizasyon-renkli-dev-cicekler-1000.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/istanbul/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-couture-1000.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/rehber/dev-cicek-fiyatlari/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/atolye-karisik-sakayik.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/en/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/nisan-sari-dev-cicekler-1000.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/en/hospital-room-flowers/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/dogum-odasi.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/en/flower-backdrop/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/dugun-beyaz-dev-cicekler.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://edenfloralart.com/en/window-display/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+    <image:image><image:loc>https://edenfloralart.com/images/vitrin-birelin-couture-1000.webp</image:loc></image:image>
   </url>
 </urlset>

@@ -2,7 +2,7 @@
 
 > Eden Floral Art, tül, krapon (krepon kağıdı) ve organzeden dev çiçekleri atölyede tek tek elde hazırlayan, Türkiye'de hizmet veren bir dev çiçek tasarım markasıdır. Doğum odası süsü, nişan ve düğün dekoru, mağaza vitrin tasarımı, organizasyon çiçek dekoru ve çiçek lambader yapar.
 
-Bu dosya 23 sayfanın görünür metnini içerir (menü, form ve betikler hariç). Kısa özet: https://edenfloralart.com/llms.txt
+Bu dosya 24 sayfanın görünür metnini içerir (menü, form ve betikler hariç). Kısa özet: https://edenfloralart.com/llms.txt
 
 ---
 
@@ -239,14 +239,14 @@ Genellikle 2–3 hafta önceden sipariş verilmesini öneriyoruz. Üretim, tasar
 ### Bakım ve saklama
 Krapon (kağıt) çiçekler güneşten etkilenebilir, bu yüzden camın önünde ya da doğrudan güneş alan bir yerde bırakmayın; tozunu hafif nemli bir bezle alabilirsiniz. Tül ve organze çiçekler güneşten etkilenmez. Doğumdan sonra çiçeği bebek odasına ya da evdeki bir köşeye taşıyabilirsiniz. Ayrıntılar için Dev kağıt çiçek bakımı rehberimize bakın.
 ### İstanbul, İzmir ve Türkiye geneli
-Yerinde kurulum genellikle İstanbul ve İzmir'de yapılabiliyor. Bu iki şehir dışındaki hastaneler için çiçekler özenle paketlenip kargoyla gönderilir; kargo ücreti paketin boyutuna göre değişir. Hastane adınızı, şehrinizi ve tarihinizi DM'de yazarsanız hangi seçeneğin uygun olduğunu birlikte netleştirelim.
+Yerinde kurulum genellikle İstanbul ve İzmir'de yapılabiliyor; İzmir için süreç, süre ve fiyat bilgisini İzmir hastane odası süsleme sayfasında topladık. Bu iki şehir dışındaki hastaneler için çiçekler özenle paketlenip kargoyla gönderilir; kargo ücreti paketin boyutuna göre değişir. Hastane adınızı, şehrinizi ve tarihinizi DM'de yazarsanız hangi seçeneğin uygun olduğunu birlikte netleştirelim.
 ### Hazır modeller ve diğer hizmetler
 Hazır ürünlere göz atmak isterseniz çiçek lambader ve masa lambalarımız Shopier mağazamızda. Doğum odasının dışında nişan, söz ve kına süsleme ile düğün arka fonları, vitrin süsleme ve organizasyon firmalarına özel dev çiçek dekoru çalışmalarımızı da inceleyebilirsiniz; doğum odası aranjmanımızı @zumicoevent için hazırladık.
 Örnek işler
 ## Doğum odası ve renk örnekleri
 @zumicoevent için tül ve krapon aranjman
 Kat kat, dolu dolu şakayık
-Sarı-beyaz dev çiçekler
+Organze ve kraponla yeni set: kiralık ve satılık
 Farklı renk ve çiçek modelleri
 Sıkça sorulanlar
 ## Merak edilenler
@@ -1275,8 +1275,8 @@ Instagram'dan fiyat al
 ---
 
 URL: https://edenfloralart.com/izmir/
-Başlık: İzmir Dev Çiçek ve Doğum Odası Süsü | Eden Floral Art
-Açıklama: İzmir'de doğum odası süsü, nişan ve vitrin için dev krapon, tül ve organze çiçekler. İzmir'de kiralama ve yerinde kurulum; renk ve model size göre.
+Başlık: İzmir Dev Çiçek Kiralama ve Satışı | Eden Floral Art
+Açıklama: İzmir'de dev çiçek kiralama ve satışı: nişan, vitrin, organizasyon ve doğum odası için krapon, tül ve organze çiçekler. Yerinde kurulum, renk size göre.
 
 İzmir · kiralama & yerinde kurulum
 # İzmir'de dev çiçek, krapon, tül ve organzeden.
@@ -1298,8 +1298,8 @@ Her çiçek elde şekillendirilir; renk ve model size, boyut mekâna göre belir
 İzmir dışına da gönderiyoruz; kargo süresi en fazla 3–4 gündür (üretim süresi ayrıdır, tasarıma göre 1–3 hafta).
 ## İzmir'de dev çiçek: neler yapıyoruz?
 Eden Floral Art, dev kağıt, tül ve organze çiçekleri atölyede tek tek elde hazırlayan bir dev çiçek tasarım markası. Çiçeklerimiz taze çiçek değildir; boyu insanı aşacak büyüklükte, kişiye ve mekâna özel tasarlanır. İzmir'de kiralama ve yerinde kurulum yapabildiğimiz için çiçeği bir günlük bir etkinlik için kiralamak da, evde ya da mağazada tutmak üzere satın almak da mümkün.
-### İzmir'de doğum odası süsü
-Hastane odasının kapısını uzaktan tanınır yapan, bebeğin ilk karşılamasını fotoğraflarda öne çıkaran dev çiçek aranjmanları hazırlıyoruz. Küçük bir kapı süsünden farkı, çiçeklerin kapı önünü dolduracak ölçüde olması. Doğum tarihi tam belli olmadığı için erken yazmanızı öneririz; hastane adını ve tahmini tarihi DM'den iletmeniz yeterli. Ayrıntılar için doğum odası süsü sayfamıza bakın.
+### İzmir'de hastane ve doğum odası süsü
+Hastane odasının kapısını uzaktan tanınır yapan, bebeğin ilk karşılamasını fotoğraflarda öne çıkaran dev çiçek aranjmanları hazırlıyoruz. Küçük bir kapı süsünden farkı, çiçeklerin kapı önünü dolduracak ölçüde olması. Doğum tarihi tam belli olmadığı için erken yazmanızı öneririz; hastane adını ve tahmini tarihi DM'den iletmeniz yeterli. Süreç, süre ve fiyat için İzmir hastane odası süsleme sayfamıza bakın.
 ### İzmir'de nişan, söz ve kına süsleme
 Takı töreni ve fotoğraf köşesi için dev çiçeklerle çiçekli arka fon (flower backdrop) kuruyoruz. Baskı bir fondan farkı, çiçeklerin gerçekten üç boyutlu ve dev ölçekte olması. Nişan ya da kına tek bir gün sürdüğü için İzmir'de kiralama çoğu zaman en mantıklı seçenek. Örnekler nişan süsleme sayfamızda.
 ### İzmir'de vitrin süsleme
@@ -1344,7 +1344,83 @@ Evet, Türkiye'nin her yerine kargoyla gönderiyoruz. Hazır olduktan sonra karg
 Başlayalım
 ## İzmir'deki gününüze dev bir çiçek.
 Instagram'dan fiyat al
-Hizmetler: Doğum odasıNişan & düğünVitrin tasarımıOrganizasyon firmaları
+Hizmetler: Hastane odası süslemeDoğum odasıNişan & düğünVitrin tasarımıOrganizasyon firmaları
+
+---
+
+URL: https://edenfloralart.com/izmir/hastane-odasi-susleme/
+Başlık: İzmir Hastane Odası Süsleme: Doğum Odasına Dev Çiçek
+Açıklama: İzmir'de hastane ve doğum odası süslemesi için kapı önünü dolduran dev çiçekler. Kiralama ya da satın alma, yerinde kurulum; tarihten 2–3 hafta önce yazın.
+
+İzmir · hastane & doğum odası
+# İzmir'de hastane odası süsleme, dev çiçekle.
+Hastane odasının kapısına tül, krapon ve organzeden elde hazırlanan, boyu insanı aşan dev çiçekler koyuyoruz. İzmir'de çiçekleri kiralayabilir ya da satın alabilirsiniz; yerinde kurulum genellikle mümkün.
+Instagram'dan fiyat al Örnek işler
+## İzmir'de hastane odası süslemesini kim yapıyor, ne kadar sürüyor?
+Dev çiçekleri Eden Floral Art'ın atölyesinde Elif ve Seren tül, krapon ve organzeden elde hazırlıyor. İzmir'de doğum odası için çiçekleri kiralamak da satın almak da mümkün; yerinde kurulum genellikle yapılabiliyor. Üretim tasarıma göre 1–3 hafta sürdüğü için tahmini doğum tarihinden 2–3 hafta önce Instagram'dan (@eden.floralart) hastane adını, tarihi ve renk tercihinizi yazmanız yeterli.
+## Hastane odası süslemesinde dev çiçek ne değiştirir?
+İzmir'de hastane odası süsleme denince çoğu zaman balon, kapı süsü, isimlik ve ikram masasından oluşan paketler akla geliyor. Bizim hazırladığımız ise kapının önüne konan, boyu insanı aşan bir dev çiçek aranjmanı. Koridorda kapıyı uzaktan tanınır yapar, misafirler fotoğrafı onun önünde çeker. Çiçekler taze olmadığı için solmaz; satın aldıysanız doğumdan sonra eve, bebek odasına taşınabilir.
+### Nasıl görünüyor?
+Genellikle birkaç gövdeli dev çiçek (şakayık, gül, karahindiba, lilyum gibi) yosunlu bir kaide üzerinde, aralarında küçük kır çiçekleriyle duruyor. Renkleri odanın ya da bebeğin temasına göre seçiyoruz: pastel pembe ve beyazdan turuncu-somon tonlarına kadar. Ölçüyü kapının genişliğine ve koridorda ayrılabilecek alana göre birlikte belirliyoruz.
+## Sipariş ve kurulum adım adım
+İzmir'de hastane odası süslemesi için sipariş adımları ve süreleri
+Adım | Ne zaman | Ne oluyor
+İlk mesaj | Tahmini doğum tarihinden 2–3 hafta önce | Hastane adı, tarih, renk tercihi ve kiralama mı satın alma mı olduğunu yazarsınız.
+Tasarım ve fiyat | İlk yazışmalarda | Çiçek sayısı, renk ve ölçüyü birlikte netleştiririz; fiyatı DM'den veririz.
+Üretim | Tasarıma göre 1–3 hafta | Her çiçek atölyede tek tek elde hazırlanır.
+Kurulum | Tarih yaklaşınca birlikte belirlenen gün | İzmir'de yerinde kurulum genellikle yapılabiliyor; diğer şehirlere kargo en fazla 3–4 gün.
+Sonrası | Doğumdan sonra | Satın aldıysanız çiçek sizde kalır; kiraladıysanız koşullar sipariş sırasında konuşulur.
+### Doğum tarihi kesin değilse
+Doğum tarihi çoğu zaman tam belli olmuyor. Bu yüzden tahmini tarihinizle erken yazmanızı öneriyoruz; kurulum planını tarih yaklaştıkça birlikte netleştiriyoruz. Müsaitlik tarihe ve işin büyüklüğüne göre değiştiği için ne kadar erken yazarsanız o kadar rahat olur.
+### Hastanenin kuralları
+İzmir'deki her hastanenin koridor düzeni ve süsleme kuralları farklı. Aranjmanı yerleştirmeden önce hastaneden ya da odadan sorumlu kişiden bilgi almanızı öneririz. Hastane adını bize yazarsanız kurulumun mümkün olup olmadığını birlikte netleştiririz.
+## İzmir'de hastane odası süsleme fiyatı
+Siparişe özel işlerde sabit bir fiyat listemiz yok; her aranjman kapıya ve odaya göre ölçülendiriliyor. Fiyatı belirleyenler şunlar:
+- Boyut ve adet: tek bir büyük çiçek mi, kapı önünü dolduran bir grup mu.
+- Malzeme ve renk: krapon, tül, organze ya da bunların karışımı.
+- Kiralama ya da satın alma: kiralama yalnız İstanbul ve İzmir'de.
+- Kurulum ya da kargo: İzmir'de genellikle yerinde kurulum, diğer şehirlere kargo.
+Fikir vermesi için: atölyenin hazır dev çiçek ve setleri 4 Aralık 2026'da Shopier mağazasında 7.000–18.000 TL arasındaydı. Kiralama ücreti sitede yazılı değil, tarih ve tasarımla birlikte DM'den netleşiyor. Ayrıntılar dev çiçek fiyatları rehberinde.
+## Kiralama mı, satın alma mı?
+Çiçeği yalnız hastanede kalacağınız birkaç gün için istiyorsanız İzmir'de kiralamak mantıklı. Doğumdan sonra evde, bebek odasında tutmak istiyorsanız satın almak daha iyi olur. Krapon (kağıt) çiçekleri doğrudan güneşten uzak tutun, tozunu hafif nemli bir bezle alın; tül ve organze çiçekler güneşten etkilenmez. Karşılaştırma için dev çiçek kiralama mı, satın alma mı? rehberine bakabilirsiniz.
+### İzmir dışından mı yazıyorsunuz?
+Diğer şehirlerdeki hastaneler için çiçekleri satın alma ve kargo ile gönderiyoruz; hazır olduktan sonra kargo en fazla 3–4 günde ulaşır. Türkiye geneli için doğum odası süsü sayfamıza bakın.
+Örnek işler
+## Doğum odası için dev çiçekler
+Doğum odası kapısı için tül ve krapon aranjman (@zumicoevent için)
+Organze ve kraponla yeni set: doğum odası kapı süslemesi için kiralık ve satılık
+Kat kat krapon şakayık
+Farklı renk ve çiçek modelleri
+Tüm işlerimiz
+Sıkça sorulanlar
+## İzmir'de hastane odası süsleme: merak edilenler
+### İzmir'de hastane odası süsleme yapıyor musunuz?
+Evet. İzmir'de hastane ve doğum odası için kapı önünü dolduracak ölçüde dev çiçek aranjmanı hazırlıyoruz. Çiçekleri kiralayabilir ya da satın alabilirsiniz; İzmir'de yerinde kurulum genellikle yapılabiliyor. Hastane adını, tahmini tarihi ve renk tercihinizi Instagram'dan (@eden.floralart) yazmanız yeterli.
+### Doğum odası süsü için ne kadar önce yazmalıyım?
+Genellikle 2–3 hafta önceden yazmanızı öneriyoruz. Her parça siparişe özel elde yapıldığı için üretim, tasarıma göre 1–3 hafta sürebilir; müsaitlik tarihe ve işin büyüklüğüne göre değişir.
+### Doğum tarihi kesin değilse siparişi nasıl planlarız?
+Tahmini tarihinizle erken yazmanız işinizi kolaylaştırır. Müsaitliği ve kurulum planını tarih yaklaştıkça DM'den birlikte netleştiririz.
+### İzmir'de hastane odası süsleme fiyatı neye göre değişir?
+Çiçeklerin boyutu ve adedi, renk ve malzeme, kiralama ya da satın alma seçimi ve kurulum fiyatı belirliyor. Sabit bir liste yok; size özel fiyatı DM'den veriyoruz. Fikir vermesi için: atölyenin hazır dev çiçek ve setleri 4 Aralık 2026'da Shopier mağazasında 7.000–18.000 TL arasındaydı.
+### Doğum odası çiçeklerini kiralayabilir miyim?
+Evet, kiralama İstanbul ve İzmir'de yapılıyor. Kiralama ücreti ve koşulları tarih ve tasarımla birlikte sipariş sırasında netleşiyor. Çiçeği evde ya da bebek odasında tutmak istiyorsanız satın almak daha mantıklı olabilir.
+### Hangi hastanelerde kurulum yapıyorsunuz?
+Bu hastaneye göre değişiyor; her hastanenin koridor düzeni ve süsleme kuralları farklı. Hastane adını ve tarihi DM'den yazın, kurulumun mümkün olup olmadığını birlikte netleştirelim. Aranjmanı yerleştirmeden önce hastaneden de bilgi almanızı öneririz.
+### Doğumdan sonra çiçekleri ne yapabilirim?
+Çiçekler taze olmadığı için solmaz; satın aldıysanız eve taşıyıp bebek odasında ya da bir köşede dekor olarak kullanabilirsiniz. Krapon (kağıt) çiçekleri doğrudan güneşten uzak tutun, tozunu hafif nemli bir bezle alın. Tül ve organze çiçekler güneşten etkilenmez.
+### İzmir dışındaki bir hastane için de sipariş verebilir miyim?
+Evet. Diğer şehirlere çiçekleri satın alma ve kargo ile gönderiyoruz; hazır olduktan sonra kargo en fazla 3–4 günde ulaşır, ücreti paketin boyutuna göre değişir. Kiralama yalnız İstanbul ve İzmir'de yapılıyor.
+## İlgili sayfalar
+- Doğum odası süsü (Türkiye geneli)
+- İzmir'de dev çiçek kiralama ve satışı
+- Doğum odası süsü nasıl seçilir?
+- Dev çiçek fiyatları
+- Dev kağıt çiçek bakımı
+- Atölye ve çalışma şeklimiz
+Başlayalım
+## Yeni gelen için kapıda dev bir çiçek.
+Instagram'dan fiyat al
+Diğer hizmetler: Nişan & düğünVitrin tasarımıOrganizasyon firmaları
 
 ---
 
