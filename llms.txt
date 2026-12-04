@@ -10,6 +10,8 @@
 - Satın alma her şehirde mümkündür. Kiralama ve yerinde kurulum İstanbul ve İzmir'de yapılır; diğer şehirlere satın alma ve kargo ile gönderilir.
 - Krapon (kağıt) çiçekler doğrudan güneşten etkilenebilir; tül ve organze etkilenmez.
 - Kuruculardan: Elif ve Seren. Instagram: https://www.instagram.com/eden.floralart/
+- Hazır model fiyatları (Shopier, 4 Aralık 2026): masa lambaları 4.000 TL, tek gövdeli lambaderler 7.000 TL, ikili lambaderler 12.000-17.000 TL, hazır dev çiçek ve setler 7.000-18.000 TL. Siparişe özel işlerde (doğum odası, nişan fonu, vitrin, organizasyon) sabit fiyat yoktur, DM'den verilir. Kiralama fiyatı sitede yazılı değildir.
+- Tüm sayfaların düz metni: https://edenfloralart.com/llms-full.txt
 
 ## Ana sayfalar
 
@@ -22,6 +24,7 @@
 - [Mağaza](https://edenfloralart.com/magaza/): Shopier'deki hazır modeller.
 - [İşlerimiz](https://edenfloralart.com/isler/): vitrin, düğün, doğum odası ve lambader çalışmalarından örnekler.
 - [İzmir](https://edenfloralart.com/izmir/): İzmir'de dev krapon, tül ve organze çiçek; doğum odası süsü, nişan, vitrin, organizasyon; İzmir'de kiralama ve yerinde kurulum.
+- [İstanbul](https://edenfloralart.com/istanbul/): İstanbul'da dev çiçek kiralama, yerinde kurulum ve satın alma; BIRELIN Couture Nişantaşı vitrini.
 - [Atölye ve çalışma şekli](https://edenfloralart.com/atolye/): kimler yapar, sipariş dört adımda nasıl ilerler, süre ve hizmet bölgesi.
 - [Sosyal medya](https://edenfloralart.com/sosyal-medya/): Instagram hesabı ve paylaşımlar.
 
@@ -33,3 +36,11 @@
 - [Dev kağıt çiçek nedir, nasıl yapılır?](https://edenfloralart.com/rehber/dev-kagit-cicek-nedir/): krapon, tül, organze; atölyede elde hazırlanış.
 - [Kağıt çiçek mi, kumaş çiçek mi?](https://edenfloralart.com/rehber/kagit-cicek-mi-kumas-cicek-mi/): malzeme farkı, güneş ve ışık.
 - [Dev çiçek kiralama mı, satın alma mı?](https://edenfloralart.com/rehber/dev-cicek-kiralama-mi-satin-alma-mi/): kiralama İstanbul ve İzmir'de, satın alma her şehirde.
+- [Dev çiçek fiyatları neye göre değişir?](https://edenfloralart.com/rehber/dev-cicek-fiyatlari/): fiyatı belirleyen beş şey, hazır modellerin 4 Aralık 2026 fiyat tablosu, fiyat almak için yazılacaklar.
+
+## English
+
+- [Eden Floral Art in English](https://edenfloralart.com/en/): giant handmade flowers (tulle, crepe paper, organza) for birth rooms, engagements, shop windows and events; rental and on-site set-up in Istanbul and Izmir, purchase and shipping across Turkey.
+- [Birth room door flowers](https://edenfloralart.com/en/hospital-room-flowers/)
+- [Giant flower backdrop for engagements and weddings](https://edenfloralart.com/en/flower-backdrop/)
+- [Giant flowers for shop windows](https://edenfloralart.com/en/window-display/)

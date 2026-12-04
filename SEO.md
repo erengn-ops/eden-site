@@ -170,3 +170,32 @@ Rakip SERP gözlemi: bu sorgularda ilk sayfa çoğunlukla ürün listeleri (Çi�
 - JSON-LD: Florist + WebSite + WebPage + ImageObject + BreadcrumbList + Service (`areaServed` İzmir) + FAQPage.
 - İç link: tüm sayfaların footer'ına "İzmir"; ana sayfadaki "İstanbul, İzmir ve Türkiye geneli" paragrafından link. Sitemap ve llms.txt'ye eklendi.
 - Sonraki: Search Console'da `/izmir/` için "Dizine eklenmesini iste"; İşletme Profili (bölüm 5) yerel paket için şart; İzmir işleri olunca sayfaya gerçek İzmir örnekleri eklenmeli.
+
+## 13. 4 Aralık 2026 turu (SEO + GEO)
+
+Denetim (betikle, tüm sayfalar): tek H1, canonical, OG/Twitter görseli, JSON-LD ayrışması, görsel alt/width/height, kırık iç bağlantı, hreflang karşılıklılığı, görünür SSS = FAQPage. Hepsi temizdi; önceden var olan küçük uyarılar: ana sayfa description 161 kr, doğum odası seçim rehberi 162 kr; ana sayfada iki parallax görselinde `loading` yok (ilk ekrana yakın, bilerek bırakıldı); en büyük görsel 272 KB (WebP). Florist/LocalBusiness düğümü zaten her sayfadaydı (`@graph` içinde `["Florist","LocalBusiness"]`, adres/telefon/puan yok, `hasMap` atölye harita bağlantısı).
+
+Yapılanlar:
+
+- **robots.txt**: arama botları (Googlebot, Bingbot, Applebot), yapay zekâ arama/asistan botları (OAI-SearchBot, ChatGPT-User, PerplexityBot, Perplexity-User, Claude-SearchBot, Claude-User, DuckAssistBot) ve eğitim botları (GPTBot, ClaudeBot, Google-Extended, Applebot-Extended, CCBot, Meta-ExternalAgent) açıkça izinli.
+- **llms-full.txt** (yeni): sitemap'teki her sayfanın `<main>` metni (menü, `aria-hidden` süsleme ve betikler hariç). Üretici `scripts/llms_full.py`; sayfa eklenince ya da metin değişince yeniden çalıştırın. `llms.txt` yeni sayfalar, İngilizce bölüm, hazır model fiyat aralığı ve llms-full bağlantısıyla güncellendi.
+- **Beş hizmet sayfası** (doğum odası, nişan, vitrin, organizasyon, lambader): hero'nun hemen altına soru başlıklı, 2–3 cümlelik "kim yapıyor, ne kadar sürüyor, nasıl sipariş verilir" cevabı ve "Fiyat neye göre değişir?" paragrafı. 26 Kasım kanca girişleri yeniden yazılmadı, yalnız blok eklendi. Lambaderde fiyat yine sayfaya yazılmadı (mağaza + fiyat rehberine bağlantı).
+- **Yeni sayfalar**:
+  - `/istanbul/`: İzmir sayfasının eşi ama kendi içeriğiyle (BIRELIN Couture Nişantaşı vitrini gerçek İstanbul işi; kiralama müsaitliğinin İstanbul/İzmir dönemlerine göre değiştiği Instagram gönderisine dayanıyor). Service `areaServed` İstanbul + FAQPage.
+  - `/rehber/dev-cicek-fiyatlari/`: fiyatı belirleyen beş şey, hazır modellerin **4 Aralık 2026'da Shopier'den canlı okunan** fiyat tablosu, özel sipariş için fiyat almak üzere yazılacaklar, kiralama fiyatının sitede olmadığı. Article + FAQPage.
+  - İngilizce küme: `/en/`, `/en/hospital-room-flowers/` (↔ doğum odası), `/en/flower-backdrop/` (↔ nişan), `/en/window-display/` (↔ vitrin). Yalnız Türkçe sayfalardaki onaylı bilgiler çevrildi; İngilizce DM ile cevap verileceği ve yurt dışı kargo YAZILMADI. hreflang `tr`/`en` karşılıklı, `x-default` Türkçe sayfa. Organizasyon ve lambader için İngilizce sayfa açılmadı (İngilizce ana sayfadan Türkçe sayfaya bağlantı).
+- **İç bağlantı**: tüm Türkçe footer'lara "İstanbul" ve "English"; ana sayfa "İstanbul, İzmir" paragrafına İstanbul bağlantısı ve rehber paragrafına fiyat rehberi; rehber dizinine fiyat rehberi (görünür liste + ItemList).
+- **Sitemap**: 23 adres. lastmod 4 Aralık yalnız içeriği değişenlerde (beş hizmet sayfası, rehber dizini, altı yeni sayfa). Footer/bağlantı eklenen diğer sayfaların tarihi değişmedi (bölüm 11 kuralı).
+
+Başka dil açılmadı: işletme yerel (İstanbul/İzmir kiralama + Türkiye içi kargo), sipariş Türkçe Instagram DM ile; Almanca/Rusça vb. için talep verisi yok. Search Console'da İngilizce sorgu görünürse yeniden değerlendirin.
+
+Bulunan ama dokunulmayanlar:
+
+- `magaza/` sayfası 12 Ekim Shopier verisiyle duruyor; 4 Aralık'ta Shopier'de "İkili dandelion" (7.000 TL) yeni, "3'lü gül" 13.000 → 11.000 TL. `data/shopier.json` güncellenmiyor; Shopier eşitleme iş akışına bakılmalı.
+- Instagram'da kiralık müsaitlik için Balıkesir de geçiyor (16 Eki); sitede kiralama kuralı İstanbul + İzmir olduğu için eklenmedi. Sahibi onaylarsa kiralama metinleri güncellenir.
+- Çerez onay bandı (`assets/analytics.js`) İngilizce sayfalarda da Türkçe görünüyor.
+- Dört rehber/atölye sayfasının FAQPage'i `@graph` içinde; iki eski rehberde (doğum odası seçimi, bakım) görünür SSS ve FAQPage yok.
+
+Sahibinin onaylaması gerekenler: İngilizce DM'lere cevap verilip verilmediği; Balıkesir kiralaması; ekip İstanbul/İzmir dönem planının sayfada anılması.
+
+2–4 hafta sonra: Search Console'da `/istanbul/`, `/rehber/dev-cicek-fiyatlari/` ve `/en/` gösterimleri ("dev çiçek fiyatları", "istanbul dev çiçek kiralama"); Bing "AI Performance" raporunda alıntı.
